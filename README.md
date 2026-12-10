@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Archived.** I no longer maintain this project.
+>
+> For account limits in the Omarchy bar, try [OmaProxy](https://github.com/soojy/omaproxy), which manages its own local proxy. If you already run CLIProxyAPI, [CPA Usage Keeper](https://github.com/Willxup/cpa-usage-keeper) tracks usage, estimated costs and quotas in a web dashboard. Stop Omaquota before connecting another reader to the same usage queue.
+
 ![Omaquota](assets/title.png)
 
 <!--
